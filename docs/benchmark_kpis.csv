@@ -1,0 +1,17 @@
+metric,value
+delivered_orders,96478.0
+revenue,13221498.11
+freight,2198275.64
+aov,137.04
+window_orders,96211.0
+window_revenue,13181027.13
+unique_customers,93358.0
+repeat_customers,2801.0
+repeat_rate_pct,3.0
+orders_with_delivery_date,96470.0
+avg_delivery_days,12.56
+median_delivery_days,10.22
+late_orders,6534.0
+late_pct,6.77
+orders_with_review,95832.0
+avg_review_score,4.156

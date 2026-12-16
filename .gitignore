@@ -1,0 +1,42 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupyter temporary files
+*.tmp
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# PostgreSQL backups and temporary exports
+*.sql.bak
+*.dump
+*.backup
+
+# Raw dataset - keep locally, do not upload
+data/raw/
+
+# Temporary files
+temp/
+tmp/
