@@ -87,7 +87,7 @@ Currency is Brazilian reais (R$).
 | 7.3 | Prepare project README | ✅ |
 | 7.4 | Screenshots and documentation audit | ✅ |
 | 7.5 | Final code and repository review | ✅ |
-| 7.6 | Publish repository to GitHub | ⏳ |
+| 7.6 | Publish repository to GitHub | ✅ |
 
 ## 3. Key Decisions and Definitions
 
